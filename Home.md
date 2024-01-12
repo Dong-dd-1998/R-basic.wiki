@@ -1,5 +1,5 @@
 # Welcome to the R-basic wiki!
-##01. Quy trình phân tích dữ liệu 
+## 01. Quy trình phân tích dữ liệu 
 
 **`Bất thường → mục tiêu phân tích= thông điệp muốn truyền tải → biến số cần thiết → phương pháp thống kê → xác định lệnh / hàm trong R`**
 
