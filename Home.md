@@ -1,7 +1,7 @@
 # Welcome to the R-basic wiki!
 ## Quy trình phân tích dữ liệu 
 
-**Bất thường → mục tiêu phân tích= thông điệp muốn truyền tải → biến số cần thiết → phương pháp thống kê → xác định lệnh / hàm trong R**
+**`Bất thường → mục tiêu phân tích= thông điệp muốn truyền tải → biến số cần thiết → phương pháp thống kê → xác định lệnh / hàm trong R`**
 
 **Bất thường:**
 
@@ -10,7 +10,7 @@
 - tính nhất quán - consistency
 - lẫn lộn biến
 
-**Mục tiêu: → `đòi hỏi thời gian suy nghĩ` **
+**Mục tiêu: → `đòi hỏi thời gian suy nghĩ`**
 
 - Mô tả hay kiểm định giả thuyết
 - Muốn độc giả lĩnh hội cái thông điệp nào
@@ -21,7 +21,7 @@
 - Biến số liên quan tới mục tiêu
 - Biến liên tục - contimous hay phân nhóm - categorical
 
-**Phương pháp phân tích thống kê **
+**Phương pháp phân tích thống kê**
 
 - Tùy thuộc vào mục tiêp và biến số
 - Mô tả: mean, standard deviation, median, proportion
@@ -30,7 +30,7 @@
     - Biến liên tục: t-test, wilcoxon’s rank test, permutation …
     - Biến phân nhóm: chi-squared test, binomial test
 
-**Xác định hàm / lệnh trong R: **
+**Xác định hàm / lệnh trong R:**
 
 - Chỉ cần một số hàm/ lệnh căn bản
 - Hàm có thể tìm trong các package
