@@ -35,4 +35,4 @@
 - Chỉ cần một số hàm/ lệnh căn bản
 - Hàm có thể tìm trong các package
 - Mỗi phương pháp phân tích = nhiều hàm khác nhau qua nhiều gói khác
-- Có khi chỉ cần 1 lệnh từ một package# # 
+- Có khi chỉ cần 1 lệnh từ một package
